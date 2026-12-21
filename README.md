@@ -2,7 +2,7 @@
 
 > Documentation, examples and tools for ABAP development in SAP HCM and SAP HCM for SAP S/4HANA (H4S4).
 
-SAP HR code has its own rules: infotypes with validity periods, payroll clusters, structural authorizations, retroactive accounting. This list collects public material that helps with them. Most SAP Help links point to the SAP S/4HANA documentation; the same pages exist for SAP ERP HCM. The maintainer of this list also builds hcmguard; entries from hcmguard.com say so in their description.
+SAP HR code has its own rules: infotypes with validity periods, payroll clusters, structural authorizations, retroactive accounting. This list collects public material that helps with them. Most SAP Help links point to the SAP S/4HANA documentation; the same pages exist for SAP ERP HCM. The maintainer of this list also builds hcmguard and writes melihocakoglu.com.tr; entries from those sites say so in their description.
 
 ## Contents
 
@@ -44,6 +44,7 @@ SAP HR code has its own rules: infotypes with validity periods, payroll clusters
 ## Custom infotypes and enhancements
 
 - [Developing an Infotype](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/c6c3ffd90792427a9fee1a19df5b0925/2c9fe2539c70424de10000000a174cb4.html) - Creating customer infotypes in the 9000 range with PM01.
+- [What is an infotype and how is it created?](https://melihocakoglu.com.tr/en/abap/hr-abap-bilgi-tipi) - Infotype basics and a custom infotype built step by step with PM01, from the maintainer's blog.
 - [Enhancing the Single Screen](https://help.sap.com/doc/dba7e2539c70424de10000000a174cb4/3.6/en-US/9aa1e2539c70424de10000000a174cb4.html) - Adding fields to a standard infotype with the `CI_Pnnnn` include.
 - [Infotype Characteristics](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/c6c3ffd90792427a9fee1a19df5b0925/7ca1e2539c70424de10000000a174cb4.html) - Infotype attributes and the tables behind them, such as T588Z dynamic actions and T588M screen control.
 - [Dynamic Actions](https://help.sap.com/saphelp_46c/helpdata/en/57/5184ab7b35d111950d0060b03c6b76/content.htm) - What dynamic actions do when an infotype is saved (older release).
@@ -68,6 +69,7 @@ SAP HR code has its own rules: infotypes with validity periods, payroll clusters
 - [Editor for Functions and Operations](https://help.sap.com/doc/dba7e2539c70424de10000000a174cb4/3.6/en-US/67b3e0535e56424de10000000a174cb4.html) - Creating, activating and transporting functions and operations.
 - [Step-by-step guide to create a payroll custom function](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-members/step-by-step-guide-to-create-payroll-custom-function/ba-p/13256043) - Customer include and PE04, with code.
 - [Custom functions and operations in PE04](https://hcmguard.com/en/guides/pe04-functions-and-operations) - When you need one, where the code goes and how to test it, from the hcmguard guides.
+- [SAP HCM payroll function: a developer guide](https://melihocakoglu.com.tr/en/abap/hcm-bordro-fonksiyonu-olusturma) - Writing a custom payroll function from scratch with PE04 and PE01, with sample code and pitfalls, from the maintainer's blog.
 - [Retrieving the last payroll results](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-members/sample-report-program-to-retrieve-last-run-payroll-results-data-from/ba-p/13230508) - Sample report that reads the latest payroll result.
 - [Reading payroll results](https://hcmguard.com/en/guides/reading-payroll-results) - The payroll directory, SRTZA, for-period and in-period after retro runs, and RT, CRT and WPBP, from the hcmguard guides.
 - [py_demo](https://github.com/bizhuka/py_demo) - Demo report that declusters RT results into an ALV with wage type drill-down.
@@ -114,6 +116,7 @@ SAP HR code has its own rules: infotypes with validity periods, payroll clusters
 
 - [HCM Local Version for Turkey](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/adb8ccdad5eb4d9a96fd4ec2b14d5806/e248924aa2dd4bb4837cce4f208d1695.html) - Personnel Administration and Payroll for Turkey.
 - [Payroll Turkey: General Information](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/adb8ccdad5eb4d9a96fd4ec2b14d5806/40830f5452e7024be10000000a44176d.html) - How Turkish payroll is built on the Localization Development Kit.
+- [Employment certificate in SAP HR](https://melihocakoglu.com.tr/en/abap/sap-hr-calisma-belgesi) - The Turkish employment certificate as a PNP report: T7TRG01, Turkish characters, date arithmetic, the /102 tax base and SmartForm output, from the maintainer's blog.
 
 ### Spain
 
@@ -132,6 +135,7 @@ SAP HR code has its own rules: infotypes with validity periods, payroll clusters
 - [abapGit](https://docs.abapgit.org/) - Git client for ABAP; most repositories in this list install with it.
 - [zconcurrency_api](https://github.com/victorizbitskiy/zconcurrency_api) - Parallel processing API for ABAP, with a section on use in HCM.
 - [abap-reference](https://github.com/kkayacan/abap-reference) - Templates and snippets, including HR ones such as infotype screen defaults and subtype value helps.
+- [SAP employee photo with ArchiveLink](https://melihocakoglu.com.tr/en/abap/personel-fotografi-archivelink) - Where employee photos are stored, the CMS002 error and moving to a new content server, from the maintainer's blog.
 
 ## Community
 

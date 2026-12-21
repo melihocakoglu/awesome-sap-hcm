@@ -2,7 +2,7 @@
 
 > Documentation, examples and tools for ABAP development in SAP HCM and SAP HCM for SAP S/4HANA (H4S4).
 
-SAP HR code has its own rules: infotypes with validity periods, payroll clusters, structural authorizations, retroactive accounting. This list collects public material that helps with them. Most SAP Help links point to the SAP S/4HANA documentation; the same pages exist for SAP ERP HCM.
+SAP HR code has its own rules: infotypes with validity periods, payroll clusters, structural authorizations, retroactive accounting. This list collects public material that helps with them. Most SAP Help links point to the SAP S/4HANA documentation; the same pages exist for SAP ERP HCM. The maintainer of this list also builds hcmguard; entries from hcmguard.com say so in their description.
 
 ## Contents
 
@@ -121,7 +121,7 @@ SAP HR code has its own rules: infotypes with validity periods, payroll clusters
 
 ## Code quality
 
-- [hcmguard](https://hcmguard.com) - Free checks for HR ABAP mistakes such as PA writes without a lock and infotype reads without authorization, as CLI, editor plugins, GitHub Action and ATC check.
+- [hcmguard](https://hcmguard.com) - Free checks for HR ABAP mistakes such as PA writes without a lock and infotype reads without authorization, as CLI, editor plugins, GitHub Action and ATC check, by the maintainer of this list.
 - [Code Inspector](https://help.sap.com/docs/ABAP_PLATFORM_NEW/ba879a6e2ea04d9bb94c7ccd7cdac446/49205531d0fc14cfe10000000a42189b.html) - SAP's framework for static checks, which ATC runs.
 - [abapOpenChecks](https://github.com/larshp/abapOpenChecks) - Open-source Code Inspector and ATC checks, useful as examples for writing your own.
 - [abaplint](https://abaplint.org/) - Static analysis for ABAP outside the SAP system, with a [rule catalog](https://rules.abaplint.org/).

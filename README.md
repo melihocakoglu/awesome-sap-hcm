@@ -27,7 +27,7 @@ SAP HR code has its own rules: infotypes with validity periods, payroll clusters
 - [HR Logical Databases](https://help.sap.com/saphelp_470/helpdata/en/c6/8a15381b80436ce10000009b38f8cf/content.htm) - Overview of PNP, PAP and PCH (older release, still accurate).
 - [Processing a Specific Infotype Record](https://help.sap.com/saphelp_46c/helpdata/en/4f/d527e1575e11d189270000e8322f96/content.htm) - `RP_PROVIDE_FROM_LAST` and `RP_PROVIDE_FROM_FRST` with an example (older release).
 - [PROVIDE](https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-US/ABAPPROVIDE.html) - ABAP keyword documentation for processing several infotype tables over the same periods.
-- [Reading Infotypes](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/c6c3ffd90792427a9fee1a19df5b0925/c29ee2539c70424de10000000a174cb4.html) - Reading infotypes with `IF_HRPA_READ_INFOTYPE` in the decoupled framework.
+- [Reading Infotypes](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/c6c3ffd90792427a9fee1a19df5b0925/c29ee2539c70424de10000000a174cb4.html) - How `IF_HRPA_READ_INFOTYPE` returns infotype records in the decoupled framework.
 
 ## Changing master data
 

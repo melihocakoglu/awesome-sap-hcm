@@ -28,6 +28,7 @@ SAP HR code has its own rules: infotypes with validity periods, payroll clusters
 - [Processing a Specific Infotype Record](https://help.sap.com/saphelp_46c/helpdata/en/4f/d527e1575e11d189270000e8322f96/content.htm) - `RP_PROVIDE_FROM_LAST` and `RP_PROVIDE_FROM_FRST` with an example (older release).
 - [PROVIDE](https://help.sap.com/doc/abapdocu_latest_index_htm/latest/en-US/ABAPPROVIDE.html) - ABAP keyword documentation for processing several infotype tables over the same periods.
 - [Reading Infotypes](https://help.sap.com/docs/SAP_S4HANA_ON-PREMISE/c6c3ffd90792427a9fee1a19df5b0925/c29ee2539c70424de10000000a174cb4.html) - How `IF_HRPA_READ_INFOTYPE` returns infotype records in the decoupled framework.
+- [Infotype validity dates](https://hcmguard.com/en/guides/infotype-validity-dates) - Key date and period conditions, time constraints, subtypes and locked records, from the hcmguard guides.
 
 ## Changing master data
 
@@ -35,6 +36,7 @@ SAP HR code has its own rules: infotypes with validity periods, payroll clusters
 - [Programming User Interfaces in the De-Coupled Framework](https://help.sap.com/doc/dba7e2539c70424de10000000a174cb4/3.6/en-US/e29ee2539c70424de10000000a174cb4.html) - The UI layer of the decoupled framework.
 - [Migrating an Infotype](https://help.sap.com/doc/dba7e2539c70424de10000000a174cb4/3.6/en-US/299fe2539c70424de10000000a174cb4.html) - Moving a customer infotype to the decoupled framework.
 - [Changing BEGDA and ENDDA with the decoupled framework](https://community.sap.com/t5/application-development-and-automation-blog-posts/example-on-how-to-modify-begda-and-or-endda-of-any-pa-infotype-using-the/ba-p/13194852) - Code example with the master data factory and business logic classes.
+- [Updating infotypes from a program](https://hcmguard.com/en/guides/updating-infotypes) - Lock, `HR_INFOTYPE_OPERATION`, RETURN handling, test runs and COMMIT, from the hcmguard guides.
 - [hcm-time-constraint-utils](https://github.com/ycohen-dev/hcm-time-constraint-utils) - Applies infotype time constraint rules to time-dependent tables, including date splits.
 - [ABAP_EMPLOYEE_CREATE](https://github.com/eliramy/ABAP_EMPLOYEE_CREATE) - Creates employees with decoupled infotypes and shows a buffer workaround for `HR_INFOTYPE_OPERATION`.
 - [saphcmhire](https://github.com/XW-ABAP/saphcmhire) - Interface pattern for external systems that hire employees and change infotypes in PA.
@@ -65,7 +67,9 @@ SAP HR code has its own rules: infotypes with validity periods, payroll clusters
 - [Editor for Personnel Calculation Schemas](https://help.sap.com/doc/dba7e2539c70424de10000000a174cb4/3.6/en-US/c4d7e153038a424de10000000a174cb4.html) - Maintaining schemas.
 - [Editor for Functions and Operations](https://help.sap.com/doc/dba7e2539c70424de10000000a174cb4/3.6/en-US/67b3e0535e56424de10000000a174cb4.html) - Creating, activating and transporting functions and operations.
 - [Step-by-step guide to create a payroll custom function](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-members/step-by-step-guide-to-create-payroll-custom-function/ba-p/13256043) - Customer include and PE04, with code.
+- [Custom functions and operations in PE04](https://hcmguard.com/en/guides/pe04-functions-and-operations) - When you need one, where the code goes and how to test it, from the hcmguard guides.
 - [Retrieving the last payroll results](https://community.sap.com/t5/enterprise-resource-planning-blog-posts-by-members/sample-report-program-to-retrieve-last-run-payroll-results-data-from/ba-p/13230508) - Sample report that reads the latest payroll result.
+- [Reading payroll results](https://hcmguard.com/en/guides/reading-payroll-results) - The payroll directory, SRTZA, for-period and in-period after retro runs, and RT, CRT and WPBP, from the hcmguard guides.
 - [py_demo](https://github.com/bizhuka/py_demo) - Demo report that declusters RT results into an ALV with wage type drill-down.
 - [ABAP-Schema-export](https://github.com/Gazzty/ABAP-Schema-export) - Exports a payroll or time schema with all referenced rules and sub-schemas to one text file.
 
